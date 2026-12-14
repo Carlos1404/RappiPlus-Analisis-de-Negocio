@@ -15,7 +15,8 @@ Proyecto de análisis de datos orientado a evaluar el desempeño del servicio Ra
 
 ## Herramientas
 
-Python, Pandas, Matplotlib, Seaborn, SQL, PostgreSQL y SQLAlchemy.
+Python, Pandas, Matplotlib, Seaborn, SciPy, SQL,
+PostgreSQL, SQLAlchemy y Power BI.
 
 ## Estructura del proyecto
 
