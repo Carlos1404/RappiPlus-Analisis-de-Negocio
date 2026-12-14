@@ -5,3 +5,4 @@ scipy
 sqlalchemy
 psycopg2-binary
 jupyter
+Power BI
