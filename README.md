@@ -77,6 +77,37 @@ No publiques contraseñas, tokens ni archivos `.env` en GitHub.
 3. Las secciones de funnel y retención requieren acceso autorizado a PostgreSQL.
 4. Los resultados pueden variar si cambian las fuentes de datos.
 5. El dashboard de BI es un entregable independiente y no está incluido en esta versión.
+## 📊 Dashboard de Power BI
+
+Como parte del proyecto final de Data Analytics de TripleTen,
+desarrollé un reporte interactivo para visualizar el desempeño
+comercial de RappiPlus.
+
+### Vista general
+
+- Indicadores clave de desempeño (KPIs).
+- Análisis de ingresos, inversión y ganancias.
+- Comparación de clientes mayoristas y minoristas.
+- Evolución mensual de ingresos.
+- Filtros interactivos por mes, producto y tipo de cliente.
+
+![Dashboard general](dashboard_general.png)
+
+### Detalle de producto
+
+- Análisis de unidades vendidas.
+- Indicadores de inversión y rentabilidad.
+- Navegación mediante Drill-through.
+- Consulta individual por producto.
+
+![Detalle de producto](dashboard_detalle.png)
+
+### Descargar reporte
+
+[Descargar archivo de Power BI (.pbix)](RappiPlus_Business_Dashboard.pbix)
+
+Para explorar el reporte interactivo, abrir el archivo
+con Power BI Desktop.
 
 ## Nota
 
