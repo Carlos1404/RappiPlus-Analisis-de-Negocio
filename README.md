@@ -76,7 +76,7 @@ No publiques contraseñas, tokens ni archivos `.env` en GitHub.
 2. La carga de los CSV requiere conexión a internet.
 3. Las secciones de funnel y retención requieren acceso autorizado a PostgreSQL.
 4. Los resultados pueden variar si cambian las fuentes de datos.
-5. El dashboard de BI es un entregable independiente y no está incluido en esta versión.
+5. El reporte interactivo de Power BI está incluido en el repositorio y puede abrirse con Power BI Desktop.
 ## 📊 Dashboard de Power BI
 
 Como parte del proyecto final de Data Analytics de TripleTen,
